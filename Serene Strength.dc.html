@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+<script src="./support.js"></script>
+<template id="__bundler_thumbnail" data-bg-color="#1A2E35">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#1A2E35"/>
+    <g fill="none" stroke="#2BB1C4" stroke-width="34" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M470 360 L730 360"/>
+      <rect x="392" y="312" width="56" height="176" rx="22" fill="#2BB1C4" stroke="none"/>
+      <rect x="752" y="312" width="56" height="176" rx="22" fill="#2BB1C4" stroke="none"/>
+      <rect x="338" y="350" width="40" height="100" rx="18" fill="#F06543" stroke="none"/>
+      <rect x="822" y="350" width="40" height="100" rx="18" fill="#F06543" stroke="none"/>
+    </g>
+    <text x="600" y="560" font-family="Georgia, serif" font-size="60" fill="#ffffff" text-anchor="middle">Serene Strength</text>
+  </svg>
+</template>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:'Work Sans',sans-serif;color:#2D4A54;background:#fff;-webkit-font-smoothing:antialiased;line-height:1.6}
+  h1,h2,h3,h4{font-family:'Source Serif 4',serif;margin:0;color:#1A2E35;font-weight:600}
+  p{margin:0}
+  a{color:inherit}
+  section[id]{scroll-margin-top:88px}
+  .ss-h1{font-size:64px;line-height:1.06;letter-spacing:-1px}
+  .ss-h2{font-size:44px;line-height:1.14;letter-spacing:-.5px}
+  .ss-container{max-width:1180px;margin:0 auto;padding:0 28px}
+  .ss-sec{padding:104px 0}
+  .ss-g3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .ss-g4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+  .ss-two{display:grid;grid-template-columns:1.15fr 1fr;gap:72px;align-items:center}
+  .ss-two-img{display:grid;grid-template-columns:1fr 1.15fr;gap:72px;align-items:center}
+  .ss-card{transition:transform .25s ease,box-shadow .25s ease}
+  .ss-card:hover{transform:translateY(-4px);box-shadow:0 22px 48px rgba(26,46,53,.13)}
+  .ss-btn{transition:transform .15s ease,filter .15s ease,background .15s ease,color .15s ease}
+  .ss-btn:hover{transform:translateY(-1px);filter:brightness(.94)}
+  .ss-ghost:hover{text-decoration:underline}
+  .ss-navlink{position:relative;transition:color .15s ease}
+  .ss-navlink:hover{color:#126B82}
+  .ss-reveal{opacity:0;transform:translateY(20px);transition:opacity .55s ease-out,transform .55s ease-out}
+  .ss-reveal.in{opacity:1;transform:none}
+  .ss-faq-body{max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .ss-faq.open .ss-faq-body{max-height:340px}
+  .ss-faq-icon{transition:transform .3s ease}
+  .ss-faq.open .ss-faq-icon{transform:rotate(180deg)}
+  .ss-faq.open{border-color:#2BB1C4}
+  .ss-burger{display:none}
+  .ss-mobile{position:fixed;inset:0;z-index:200;background:#1A2E35;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;opacity:0;pointer-events:none;transition:opacity .3s ease}
+  input:focus,textarea:focus,select:focus{outline:none;border-color:#126B82!important;box-shadow:0 0 0 3px rgba(18,107,130,.12)}
+  @media(max-width:1024px){.ss-h1{font-size:52px}.ss-two,.ss-two-img{gap:48px}}
+  @media(max-width:900px){
+    .ss-g3,.ss-g4{grid-template-columns:1fr}
+    .ss-two,.ss-two-img{grid-template-columns:1fr;gap:40px}
+    .ss-navlinks{display:none!important}
+    .ss-burger{display:flex!important}
+    .ss-hideimg{order:-1}
+  }
+  @media(max-width:768px){.ss-h1{font-size:40px}.ss-h2{font-size:32px}.ss-sec{padding:68px 0}}
+  @media(max-width:480px){.ss-h1{font-size:34px}.ss-sec{padding:52px 0}.ss-container{padding:0 20px}}
+  @media(prefers-reduced-motion:reduce){.ss-reveal{opacity:1!important;transform:none!important}*{scroll-behavior:auto!important}}
+</style>
+</helmet>
+
+<nav class="ss-nav" style="position:fixed;top:0;left:0;width:100%;z-index:100;transition:background .3s ease,box-shadow .3s ease,padding .3s ease;padding:20px 0;background:transparent">
+  <div class="ss-container" style="display:flex;align-items:center;justify-content:space-between">
+    <a href="#top" style="font-family:'Source Serif 4',serif;font-size:22px;font-weight:600;color:#1A2E35;text-decoration:none;letter-spacing:-.3px">Serene Strength</a>
+    <div class="ss-navlinks" style="display:flex;align-items:center;gap:34px">
+      <a class="ss-navlink" href="#about" style="text-decoration:none;color:#2D4A54;font-size:15px;font-weight:500">About</a>
+      <a class="ss-navlink" href="#services" style="text-decoration:none;color:#2D4A54;font-size:15px;font-weight:500">Services</a>
+      <a class="ss-navlink" href="#packages" style="text-decoration:none;color:#2D4A54;font-size:15px;font-weight:500">Packages</a>
+      <a class="ss-navlink" href="#testimonials" style="text-decoration:none;color:#2D4A54;font-size:15px;font-weight:500">Testimonials</a>
+      <a class="ss-navlink" href="#blog" style="text-decoration:none;color:#2D4A54;font-size:15px;font-weight:500">Blog</a>
+      <a class="ss-navlink" href="#contact" style="text-decoration:none;color:#2D4A54;font-size:15px;font-weight:500">Contact</a>
+      <a class="ss-btn" href="#contact" style="background:#126B82;color:#fff;text-decoration:none;border-radius:8px;padding:10px 22px;font-size:14px;font-weight:600">Start Your Journey</a>
+    </div>
+    <button class="ss-burger" aria-label="Open menu" style="background:none;border:none;cursor:pointer;flex-direction:column;gap:5px;padding:8px">
+      <span style="display:block;width:24px;height:2px;background:#1A2E35"></span>
+      <span style="display:block;width:24px;height:2px;background:#1A2E35"></span>
+      <span style="display:block;width:24px;height:2px;background:#1A2E35"></span>
+    </button>
+  </div>
+</nav>
+
+<div class="ss-mobile">
+  <button class="ss-mclose" aria-label="Close menu" style="position:absolute;top:28px;right:28px;background:none;border:none;color:#fff;font-size:34px;line-height:1;cursor:pointer">&times;</button>
+  <a href="#about" style="color:#fff;font-family:'Source Serif 4',serif;font-size:26px;text-decoration:none">About</a>
+  <a href="#services" style="color:#fff;font-family:'Source Serif 4',serif;font-size:26px;text-decoration:none">Services</a>
+  <a href="#packages" style="color:#fff;font-family:'Source Serif 4',serif;font-size:26px;text-decoration:none">Packages</a>
+  <a href="#testimonials" style="color:#fff;font-family:'Source Serif 4',serif;font-size:26px;text-decoration:none">Testimonials</a>
+  <a href="#blog" style="color:#fff;font-family:'Source Serif 4',serif;font-size:26px;text-decoration:none">Blog</a>
+  <a href="#contact" style="color:#fff;font-family:'Source Serif 4',serif;font-size:26px;text-decoration:none">Contact</a>
+  <a href="#contact" class="ss-btn" style="margin-top:8px;background:#F06543;color:#fff;text-decoration:none;border-radius:8px;padding:13px 28px;font-size:15px;font-weight:600">Start Your Journey</a>
+</div>
+
+<!-- ============ HERO ============ -->
+<section id="top" style="background:#fff;padding:152px 0 0">
+  <div class="ss-container">
+    <div class="ss-two" style="align-items:center">
+      <div>
+        <div class="ss-reveal" data-reveal style="display:inline-block;padding:8px 16px;border:1px solid #D4E5EA;border-radius:100px;background:#F5F8FA;font-size:12.5px;font-weight:600;letter-spacing:.3px;color:#126B82;margin-bottom:28px">Certified Personal Training · Online &amp; In-Person · US · EU · UAE</div>
+        <h1 class="ss-h1 ss-reveal" data-reveal data-delay="60" style="margin-bottom:24px">Strength Is the Quietest Form of Confidence.</h1>
+        <p class="ss-reveal" data-reveal data-delay="120" style="font-size:19px;color:#2D4A54;max-width:520px;margin-bottom:36px">Serene Strength is a private coaching practice for women who are done starting over. We build training programs that fit your real life — and deliver results that last.</p>
+        <div class="ss-reveal" data-reveal data-delay="180" style="display:flex;flex-wrap:wrap;gap:14px;margin-bottom:40px">
+          <a href="#contact" class="ss-btn" style="background:#F06543;color:#fff;text-decoration:none;border-radius:8px;padding:15px 30px;font-size:15.5px;font-weight:600;min-height:44px;display:inline-flex;align-items:center">Start Your Fitness Journey</a>
+          <a href="#contact" class="ss-btn" style="background:transparent;color:#126B82;border:2px solid #126B82;text-decoration:none;border-radius:8px;padding:13px 28px;font-size:15.5px;font-weight:600;min-height:44px;display:inline-flex;align-items:center">Book a Discovery Call</a>
+        </div>
+        <div class="ss-reveal" data-reveal data-delay="240" style="display:flex;flex-wrap:wrap;gap:10px">
+          <span style="padding:8px 16px;background:#F5F8FA;border:1px solid #D4E5EA;border-radius:100px;font-size:13px;font-weight:600;color:#1A2E35">200+ Women Coached</span>
+          <span style="padding:8px 16px;background:#F5F8FA;border:1px solid #D4E5EA;border-radius:100px;font-size:13px;font-weight:600;color:#1A2E35">NASM &amp; ACE Certified</span>
+          <span style="padding:8px 16px;background:#F5F8FA;border:1px solid #D4E5EA;border-radius:100px;font-size:13px;font-weight:600;color:#1A2E35">4.9 / 5.0 Rating</span>
+          <span style="padding:8px 16px;background:#F5F8FA;border:1px solid #D4E5EA;border-radius:100px;font-size:13px;font-weight:600;color:#1A2E35">7+ Years Experience</span>
+        </div>
+      </div>
+      <div class="ss-reveal" data-reveal data-delay="120" style="position:relative">
+        <img src="uploads/01_hero_coach.jpg" alt="Alexandra Moore" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top center;border-radius:24px">
+        <div style="position:absolute;left:-18px;bottom:36px;background:#fff;border-radius:16px;box-shadow:0 18px 44px rgba(26,46,53,.18);padding:18px 20px;display:flex;align-items:center;gap:14px;max-width:248px">
+          <div style="font-family:'Source Serif 4',serif;font-size:34px;font-weight:700;color:#126B82;line-height:1">4.9</div>
+          <div style="font-size:12.5px;color:#6B8A94;line-height:1.4">Average Rating from <strong style="color:#1A2E35">147 verified</strong> coaching clients</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- stats strip -->
+  <div style="background:#EEF4F7;margin-top:88px">
+    <div class="ss-container" style="padding-top:44px;padding-bottom:44px">
+      <div class="ss-g4" style="gap:16px">
+        <div style="text-align:center">
+          <div class="ss-h2" data-count="200" data-suffix="+" style="font-size:46px;color:#126B82">0</div>
+          <div style="font-size:14px;color:#6B8A94;font-weight:500;margin-top:4px">Women Coached</div>
+        </div>
+        <div style="text-align:center">
+          <div class="ss-h2" data-count="7" data-suffix="+ Years" style="font-size:46px;color:#126B82">0</div>
+          <div style="font-size:14px;color:#6B8A94;font-weight:500;margin-top:4px">Coaching Experience</div>
+        </div>
+        <div style="text-align:center">
+          <div class="ss-h2" data-count="12" style="font-size:46px;color:#126B82">0</div>
+          <div style="font-size:14px;color:#6B8A94;font-weight:500;margin-top:4px">Countries Served</div>
+        </div>
+        <div style="text-align:center">
+          <div class="ss-h2" data-count="96" data-suffix="%" style="font-size:46px;color:#126B82">0</div>
+          <div style="font-size:14px;color:#6B8A94;font-weight:500;margin-top:4px">Client Retention</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="ss-sec" style="background:#F5F8FA">
+  <div class="ss-container">
+    <div class="ss-two-img">
+      <div class="ss-reveal ss-hideimg" data-reveal>
+        <img src="uploads/02_about.jpg" alt="Strength training" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px">
+      </div>
+      <div>
+        <div class="ss-reveal" data-reveal style="text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:600;color:#126B82;margin-bottom:18px">Why Serene Strength</div>
+        <h2 class="ss-h2 ss-reveal" data-reveal data-delay="60" style="margin-bottom:24px">Built for the Long Run.<br>Not the Quick Fix.</h2>
+        <p class="ss-reveal" data-reveal data-delay="120" style="font-size:16.5px;margin-bottom:18px;max-width:540px">Most fitness programs are designed to keep you busy. Serene Strength is designed to make you stronger — permanently. We don't believe in 30-day resets or body overhauls. We believe in building a relationship with your body that holds through career changes, life transitions, and seasons when everything feels hard.</p>
+        <p class="ss-reveal" data-reveal data-delay="160" style="font-size:16.5px;margin-bottom:34px;max-width:540px">Our coaching is personal by design. Every program is created around your schedule, your goals, and your history — not a template copied from someone else's success story.</p>
+        <div class="ss-reveal" data-reveal data-delay="220" style="display:flex;flex-direction:column;gap:18px">
+          <div style="display:flex;gap:16px;align-items:baseline"><span style="font-family:'Source Serif 4',serif;font-size:30px;font-weight:700;color:#126B82;min-width:74px">83%</span><span style="font-size:15px;color:#2D4A54">of clients reach their primary goal within 3 months</span></div>
+          <div style="display:flex;gap:16px;align-items:baseline"><span style="font-family:'Source Serif 4',serif;font-size:30px;font-weight:700;color:#126B82;min-width:74px">96%</span><span style="font-size:15px;color:#2D4A54">continue coaching past month one</span></div>
+          <div style="display:flex;gap:16px;align-items:baseline"><span style="font-family:'Source Serif 4',serif;font-size:30px;font-weight:700;color:#126B82;min-width:74px">14</span><span style="font-size:15px;color:#2D4A54">months average client tenure</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PHILOSOPHY (dark) ============ -->
+<section class="ss-sec" style="background:#1A2E35">
+  <div class="ss-container">
+    <div style="text-align:center;max-width:680px;margin:0 auto 56px">
+      <div class="ss-reveal" data-reveal style="text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:600;color:#2BB1C4;margin-bottom:18px">Our Approach</div>
+      <h2 class="ss-h2 ss-reveal" data-reveal data-delay="60" style="color:#fff;margin-bottom:20px">Training That Respects Your Life.</h2>
+      <p class="ss-reveal" data-reveal data-delay="120" style="font-size:17px;color:#A8C8D4">We built this coaching method around one belief: fitness should make your life better, not compete with it.</p>
+    </div>
+    <div class="ss-g4">
+      <div class="ss-reveal ss-card" data-reveal style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:32px 26px">
+        <div style="width:50px;height:50px;border-radius:12px;background:rgba(43,177,196,.16);display:flex;align-items:center;justify-content:center;margin-bottom:22px;color:#2BB1C4">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6.5 6.5 11 11"/><path d="m21 21-1-1"/><path d="m3 3 1 1"/><path d="m18 22 4-4"/><path d="m2 6 4-4"/><path d="m3 10 7-7"/><path d="m14 21 7-7"/></svg>
+        </div>
+        <h3 style="color:#fff;font-size:20px;margin-bottom:12px">Strength First</h3>
+        <p style="font-size:14.5px;color:#A8C8D4;line-height:1.65">We train for function before aesthetics. When you build real strength, confidence follows — you don't have to chase it.</p>
+      </div>
+      <div class="ss-reveal ss-card" data-reveal data-delay="100" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:32px 26px">
+        <div style="width:50px;height:50px;border-radius:12px;background:rgba(43,177,196,.16);display:flex;align-items:center;justify-content:center;margin-bottom:22px;color:#2BB1C4">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+        </div>
+        <h3 style="color:#fff;font-size:20px;margin-bottom:12px">Consistency Over Intensity</h3>
+        <p style="font-size:14.5px;color:#A8C8D4;line-height:1.65">Showing up imperfectly is always more valuable than the perfect workout you skipped. We design programs you can actually do.</p>
+      </div>
+      <div class="ss-reveal ss-card" data-reveal data-delay="200" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:32px 26px">
+        <div style="width:50px;height:50px;border-radius:12px;background:rgba(43,177,196,.16);display:flex;align-items:center;justify-content:center;margin-bottom:22px;color:#2BB1C4">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.29 1.49 4.04 3 5.5l7 7Z"/></svg>
+        </div>
+        <h3 style="color:#fff;font-size:20px;margin-bottom:12px">Whole-Person Coaching</h3>
+        <p style="font-size:14.5px;color:#A8C8D4;line-height:1.65">We look at sleep, stress, nutrition, and mindset alongside your training. Because everything in your body is connected.</p>
+      </div>
+      <div class="ss-reveal ss-card" data-reveal data-delay="300" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:32px 26px">
+        <div style="width:50px;height:50px;border-radius:12px;background:rgba(43,177,196,.16);display:flex;align-items:center;justify-content:center;margin-bottom:22px;color:#2BB1C4">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>
+        </div>
+        <h3 style="color:#fff;font-size:20px;margin-bottom:12px">Sustainable by Design</h3>
+        <p style="font-size:14.5px;color:#A8C8D4;line-height:1.65">Your program evolves with you — through career changes, travel, seasons, and the long arc of a life lived fully.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" class="ss-sec" style="background:#fff">
+  <div class="ss-container">
+    <div style="max-width:660px;margin-bottom:56px">
+      <div class="ss-reveal" data-reveal style="text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:600;color:#126B82;margin-bottom:18px">What We Offer</div>
+      <h2 class="ss-h2 ss-reveal" data-reveal data-delay="60" style="margin-bottom:20px">One Coach. Three Ways to Work Together.</h2>
+      <p class="ss-reveal" data-reveal data-delay="120" style="font-size:17px">Whether you prefer the flexibility of online coaching or the focus of private in-person sessions, we have a format that fits where you are right now.</p>
+    </div>
+    <div class="ss-g3">
+      <div class="ss-reveal ss-card" data-reveal style="border:1px solid #D4E5EA;border-radius:18px;padding:34px 30px;background:#fff">
+        <div style="width:52px;height:52px;border-radius:12px;background:#EEF4F7;display:flex;align-items:center;justify-content:center;margin-bottom:24px;color:#126B82"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></div>
+        <h3 style="font-size:22px;margin-bottom:14px">Online Coaching</h3>
+        <p style="font-size:15px;color:#2D4A54;margin-bottom:22px">Train from anywhere in the world with a fully custom program, weekly check-ins, video form reviews, and real-time messaging support. Designed for the woman who needs a coaching system that moves with her.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span style="font-size:12.5px;font-weight:600;color:#126B82;background:#EEF4F7;padding:5px 12px;border-radius:100px">Remote</span>
+          <span style="font-size:12.5px;font-weight:600;color:#126B82;background:#EEF4F7;padding:5px 12px;border-radius:100px">Flexible</span>
+          <span style="font-size:12.5px;font-weight:600;color:#126B82;background:#EEF4F7;padding:5px 12px;border-radius:100px">Async</span>
+        </div>
+      </div>
+      <div class="ss-reveal ss-card" data-reveal data-delay="100" style="border:1px solid #D4E5EA;border-radius:18px;padding:34px 30px;background:#fff">
+        <div style="width:52px;height:52px;border-radius:12px;background:#EEF4F7;display:flex;align-items:center;justify-content:center;margin-bottom:24px;color:#126B82"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <h3 style="font-size:22px;margin-bottom:14px">Private In-Person Sessions</h3>
+        <p style="font-size:15px;color:#2D4A54;margin-bottom:22px">Work directly with your coach in a focused, private studio setting. Ideal for those who want hands-on technique guidance, real-time feedback, and a structured in-person accountability system.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span style="font-size:12.5px;font-weight:600;color:#126B82;background:#EEF4F7;padding:5px 12px;border-radius:100px">In-Person</span>
+          <span style="font-size:12.5px;font-weight:600;color:#126B82;background:#EEF4F7;padding:5px 12px;border-radius:100px">1:1</span>
+          <span style="font-size:12.5px;font-weight:600;color:#126B82;background:#EEF4F7;padding:5px 12px;border-radius:100px">New York</span>
+        </div>
+      </div>
+      <div class="ss-reveal ss-card" data-reveal data-delay="200" style="border:1px solid #D4E5EA;border-radius:18px;padding:34px 30px;background:#fff">
+        <div style="width:52px;height:52px;border-radius:12px;background:#EEF4F7;display:flex;align-items:center;justify-content:center;margin-bottom:24px;color:#126B82"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3 style="font-size:22px;margin-bottom:14px">Small Group Programs</h3>
+        <p style="font-size:15px;color:#2D4A54;margin-bottom:22px">Train alongside 4–6 like-minded women in an intimate group environment. All the structure of private coaching, with the added energy of a supportive community. Running 8-week cycles.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span style="font-size:12.5px;font-weight:600;color:#126B82;background:#EEF4F7;padding:5px 12px;border-radius:100px">Community</span>
+          <span style="font-size:12.5px;font-weight:600;color:#126B82;background:#EEF4F7;padding:5px 12px;border-radius:100px">8 Weeks</span>
+          <span style="font-size:12.5px;font-weight:600;color:#126B82;background:#EEF4F7;padding:5px 12px;border-radius:100px">Strength</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PACKAGES ============ -->
+<section id="packages" class="ss-sec" style="background:#F5F8FA">
+  <div class="ss-container">
+    <div style="text-align:center;max-width:640px;margin:0 auto 56px">
+      <div class="ss-reveal" data-reveal style="text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:600;color:#126B82;margin-bottom:18px">Investment</div>
+      <h2 class="ss-h2 ss-reveal" data-reveal data-delay="60" style="margin-bottom:20px">Choose Your Path to Stronger.</h2>
+      <p class="ss-reveal" data-reveal data-delay="120" style="font-size:17px">All packages include a complimentary 30-minute discovery call. No commitment required before we speak.</p>
+    </div>
+    <div class="ss-g3" style="align-items:center">
+      <!-- Foundation -->
+      <div class="ss-reveal ss-card" data-reveal style="background:#fff;border:1px solid #D4E5EA;border-radius:20px;padding:36px 30px">
+        <h3 style="font-size:24px;margin-bottom:8px">Foundation</h3>
+        <p style="font-size:14px;color:#6B8A94;margin-bottom:22px;min-height:42px">For women beginning their strength journey or returning after a break.</p>
+        <div style="margin-bottom:24px"><span style="font-family:'Source Serif 4',serif;font-size:42px;font-weight:700;color:#1A2E35">$247</span><span style="color:#6B8A94;font-size:15px"> / month</span></div>
+        <div style="display:flex;flex-direction:column;gap:13px;margin-bottom:30px">
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14.5px;color:#2D4A54">Custom 12-week training program</span></div>
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14.5px;color:#2D4A54">Bi-weekly 1:1 video check-ins</span></div>
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14.5px;color:#2D4A54">Training app access and workout logging</span></div>
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14.5px;color:#2D4A54">Technique video review (2x/month)</span></div>
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14.5px;color:#2D4A54">Email support (response within 24h)</span></div>
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14.5px;color:#2D4A54">Access to beginner resource library</span></div>
+        </div>
+        <a href="#contact" class="ss-btn" style="display:block;text-align:center;background:transparent;color:#126B82;border:2px solid #126B82;text-decoration:none;border-radius:8px;padding:12px;font-size:15px;font-weight:600">Get Started</a>
+      </div>
+      <!-- Transform -->
+      <div class="ss-reveal" data-reveal data-delay="100" style="background:#126B82;border-radius:22px;padding:42px 32px;transform:scale(1.03);box-shadow:0 26px 56px rgba(18,107,130,.32);position:relative;z-index:2">
+        <div style="position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:#F06543;color:#fff;font-size:12px;font-weight:700;letter-spacing:.5px;padding:7px 18px;border-radius:100px;text-transform:uppercase">Most Popular</div>
+        <h3 style="font-size:24px;margin-bottom:8px;color:#fff">Transform</h3>
+        <p style="font-size:14px;color:#A8C8D4;margin-bottom:22px;min-height:42px">For women ready to make consistent, measurable progress.</p>
+        <div style="margin-bottom:24px"><span style="font-family:'Source Serif 4',serif;font-size:42px;font-weight:700;color:#fff">$447</span><span style="color:#A8C8D4;font-size:15px"> / month</span></div>
+        <div style="display:flex;flex-direction:column;gap:13px;margin-bottom:30px">
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14.5px;color:#fff">Fully custom program (updated monthly)</span></div>
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14.5px;color:#fff">Weekly 1:1 video check-ins (50 min)</span></div>
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14.5px;color:#fff">Nutrition framework and habit guidance</span></div>
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14.5px;color:#fff">Daily messaging support</span></div>
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14.5px;color:#fff">Priority response (within 4 hours)</span></div>
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14.5px;color:#fff">Unlimited form video review</span></div>
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14.5px;color:#fff">Recipe and meal planning library</span></div>
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14.5px;color:#fff">Monthly progress analysis</span></div>
+        </div>
+        <a href="#contact" class="ss-btn" style="display:block;text-align:center;background:#F06543;color:#fff;text-decoration:none;border-radius:8px;padding:14px;font-size:15px;font-weight:600">Start Your Journey</a>
+      </div>
+      <!-- Elite -->
+      <div class="ss-reveal ss-card" data-reveal data-delay="200" style="background:#fff;border:1px solid #D4E5EA;border-radius:20px;padding:36px 30px">
+        <h3 style="font-size:24px;margin-bottom:8px">Elite</h3>
+        <p style="font-size:14px;color:#6B8A94;margin-bottom:22px;min-height:42px">For women who want the highest level of support and personalization.</p>
+        <div style="margin-bottom:24px"><span style="font-family:'Source Serif 4',serif;font-size:42px;font-weight:700;color:#1A2E35">$797</span><span style="color:#6B8A94;font-size:15px"> / month</span></div>
+        <div style="display:flex;flex-direction:column;gap:13px;margin-bottom:30px">
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14.5px;color:#2D4A54;font-weight:600">Everything in Transform, plus:</span></div>
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14.5px;color:#2D4A54">Bi-weekly live video strategy calls (50 min)</span></div>
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14.5px;color:#2D4A54">Comprehensive nutrition planning (full macros)</span></div>
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14.5px;color:#2D4A54">Sleep and recovery optimization protocol</span></div>
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14.5px;color:#2D4A54">Lifestyle and stress management coaching</span></div>
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14.5px;color:#2D4A54">VIP response priority (within 2 hours)</span></div>
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14.5px;color:#2D4A54">Exclusive content vault access</span></div>
+        </div>
+        <a href="#contact" class="ss-btn" style="display:block;text-align:center;background:#126B82;color:#fff;text-decoration:none;border-radius:8px;padding:13px;font-size:15px;font-weight:600">Apply for Elite</a>
+      </div>
+    </div>
+    <p class="ss-reveal" data-reveal style="text-align:center;margin-top:44px;color:#6B8A94;font-size:15px">Not sure which is right for you? <a href="#contact" class="ss-ghost" style="color:#126B82;font-weight:600;text-decoration:none">Book a free 30-minute discovery call first.</a> No pressure, no pitch.</p>
+  </div>
+</section>
+
+<!-- ============ TRANSFORMATION ============ -->
+<section class="ss-sec" style="background:#fff">
+  <div class="ss-container">
+    <div style="max-width:660px;margin-bottom:56px">
+      <div class="ss-reveal" data-reveal style="text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:600;color:#126B82;margin-bottom:18px">Real Results</div>
+      <h2 class="ss-h2 ss-reveal" data-reveal data-delay="60" style="margin-bottom:20px">Not Before &amp; After Photos. Before &amp; After Lives.</h2>
+      <p class="ss-reveal" data-reveal data-delay="120" style="font-size:17px">These are not dramatic 12-week transformations engineered for a photoshoot. These are women who changed their relationship with their bodies — and kept it.</p>
+    </div>
+    <div class="ss-g3">
+      <div class="ss-reveal ss-card" data-reveal style="border:1px solid #D4E5EA;border-radius:18px;overflow:hidden;background:#fff">
+        <img src="uploads/03_transform_sarah.jpg" alt="Sarah M." style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover">
+        <div style="padding:26px 24px">
+          <div style="font-weight:600;color:#1A2E35;font-size:16px;margin-bottom:14px">Sarah M., 34 · New York, NY</div>
+          <div style="display:flex;flex-wrap:wrap;gap:7px;margin-bottom:18px">
+            <span style="font-size:12px;font-weight:600;color:#126B82;background:#EEF4F7;padding:5px 11px;border-radius:6px">-22 lbs over 9 months</span>
+            <span style="font-size:12px;font-weight:600;color:#126B82;background:#EEF4F7;padding:5px 11px;border-radius:6px">First pull-up at 34</span>
+            <span style="font-size:12px;font-weight:600;color:#126B82;background:#EEF4F7;padding:5px 11px;border-radius:6px">Zero back pain</span>
+          </div>
+          <p style="font-family:'Source Serif 4',serif;font-style:italic;font-size:16px;color:#2D4A54;line-height:1.55;margin-bottom:16px">"I came to Serene Strength completely exhausted. I left every session feeling more like myself."</p>
+          <div style="font-size:13px;color:#6B8A94;font-weight:500">12 months coaching</div>
+        </div>
+      </div>
+      <div class="ss-reveal ss-card" data-reveal data-delay="100" style="border:1px solid #D4E5EA;border-radius:18px;overflow:hidden;background:#fff">
+        <img src="uploads/04_transform_priya.jpg" alt="Priya K." style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover">
+        <div style="padding:26px 24px">
+          <div style="font-weight:600;color:#1A2E35;font-size:16px;margin-bottom:14px">Priya K., 41 · London, UK</div>
+          <div style="display:flex;flex-wrap:wrap;gap:7px;margin-bottom:18px">
+            <span style="font-size:12px;font-weight:600;color:#126B82;background:#EEF4F7;padding:5px 11px;border-radius:6px">Core strength rebuilt</span>
+            <span style="font-size:12px;font-weight:600;color:#126B82;background:#EEF4F7;padding:5px 11px;border-radius:6px">Running 5K weekly</span>
+            <span style="font-size:12px;font-weight:600;color:#126B82;background:#EEF4F7;padding:5px 11px;border-radius:6px">18 months consistent</span>
+          </div>
+          <p style="font-family:'Source Serif 4',serif;font-style:italic;font-size:16px;color:#2D4A54;line-height:1.55;margin-bottom:16px">"I needed a coach who understood that I wasn't a beginner — I was a mother in a new body. That's exactly what I found."</p>
+          <div style="font-size:13px;color:#6B8A94;font-weight:500">18 months coaching</div>
+        </div>
+      </div>
+      <div class="ss-reveal ss-card" data-reveal data-delay="200" style="border:1px solid #D4E5EA;border-radius:18px;overflow:hidden;background:#fff">
+        <img src="uploads/05_transform_fatima.jpg" alt="Fatima A." style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover">
+        <div style="padding:26px 24px">
+          <div style="font-weight:600;color:#1A2E35;font-size:16px;margin-bottom:14px">Fatima A., 45 · Dubai, UAE</div>
+          <div style="display:flex;flex-wrap:wrap;gap:7px;margin-bottom:18px">
+            <span style="font-size:12px;font-weight:600;color:#126B82;background:#EEF4F7;padding:5px 11px;border-radius:6px">Training 4x/week for 2 years</span>
+            <span style="font-size:12px;font-weight:600;color:#126B82;background:#EEF4F7;padding:5px 11px;border-radius:6px">Bone density improved</span>
+            <span style="font-size:12px;font-weight:600;color:#126B82;background:#EEF4F7;padding:5px 11px;border-radius:6px">Energy at 10-year high</span>
+          </div>
+          <p style="font-family:'Source Serif 4',serif;font-style:italic;font-size:16px;color:#2D4A54;line-height:1.55;margin-bottom:16px">"My doctor is genuinely impressed. My energy is the best it's been in ten years. And I actually enjoy exercising now."</p>
+          <div style="font-size:13px;color:#6B8A94;font-weight:500">2 years coaching</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section id="testimonials" class="ss-sec" style="background:#F5F8FA">
+  <div class="ss-container">
+    <div style="text-align:center;max-width:640px;margin:0 auto 48px">
+      <div class="ss-reveal" data-reveal style="text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:600;color:#126B82;margin-bottom:18px">Client Stories</div>
+      <h2 class="ss-h2 ss-reveal" data-reveal data-delay="60" style="margin-bottom:24px">Hear It from the Women Who've Been Here.</h2>
+      <div class="ss-reveal" data-reveal data-delay="120" style="display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid #D4E5EA;border-radius:100px;padding:10px 20px">
+        <span style="display:flex;gap:2px">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="#F06543"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="#F06543"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="#F06543"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="#F06543"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="#F06543"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg>
+        </span>
+        <span style="font-size:14.5px;color:#2D4A54;font-weight:500"><strong style="color:#1A2E35">4.9 out of 5.0</strong> — Based on 147 verified coaching clients</span>
+      </div>
+    </div>
+    <div class="ss-g3">
+      <div class="ss-reveal ss-card" data-reveal style="background:#fff;border:1px solid #D4E5EA;border-radius:18px;padding:30px 28px;display:flex;flex-direction:column">
+        <span style="display:flex;gap:2px;margin-bottom:18px">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#F06543"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#F06543"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#F06543"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#F06543"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#F06543"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg>
+        </span>
+        <p style="font-size:15.5px;color:#2D4A54;line-height:1.7;margin-bottom:22px;flex:1">"I've worked with three different coaches before finding Serene Strength. The difference is the attention to detail and the respect for my life outside the gym. My program always made sense for what was happening in my week."</p>
+        <div style="display:flex;align-items:center;gap:13px">
+          <img src="uploads/06_avatar_melissa.jpg" alt="Melissa T." style="width:72px;height:72px;border-radius:50%;object-fit:cover;flex-shrink:0">
+          <div><div style="font-weight:600;color:#1A2E35;font-size:15px">Melissa T.</div><div style="font-size:13px;color:#6B8A94">32 · Chicago, IL</div></div>
+        </div>
+      </div>
+      <div class="ss-reveal ss-card" data-reveal data-delay="100" style="background:#fff;border:1px solid #D4E5EA;border-radius:18px;padding:30px 28px;display:flex;flex-direction:column">
+        <span style="display:flex;gap:2px;margin-bottom:18px">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#F06543"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#F06543"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#F06543"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#F06543"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#F06543"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg>
+        </span>
+        <p style="font-size:15.5px;color:#2D4A54;line-height:1.7;margin-bottom:22px;flex:1">"I joined with no expectations and ended up completely changing my relationship with fitness. I'm not chasing a number anymore. I'm building a practice. That distinction changed everything."</p>
+        <div style="display:flex;align-items:center;gap:13px">
+          <img src="uploads/07_avatar_emma.jpg" alt="Emma R." style="width:72px;height:72px;border-radius:50%;object-fit:cover;flex-shrink:0">
+          <div><div style="font-weight:600;color:#1A2E35;font-size:15px">Emma R.</div><div style="font-size:13px;color:#6B8A94">29 · Amsterdam, Netherlands</div></div>
+        </div>
+      </div>
+      <div class="ss-reveal ss-card" data-reveal data-delay="200" style="background:#fff;border:1px solid #D4E5EA;border-radius:18px;padding:30px 28px;display:flex;flex-direction:column">
+        <span style="display:flex;gap:2px;margin-bottom:18px">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#F06543"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#F06543"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#F06543"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#F06543"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#F06543"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg>
+        </span>
+        <p style="font-size:15.5px;color:#2D4A54;line-height:1.7;margin-bottom:22px;flex:1">"What I valued most was that the program wasn't built around my weight. It was built around my goals. I'm stronger, I sleep better, and I have energy I haven't felt in years."</p>
+        <div style="display:flex;align-items:center;gap:13px">
+          <img src="uploads/08_avatar_nadia.jpg" alt="Nadia S." style="width:72px;height:72px;border-radius:50%;object-fit:cover;flex-shrink:0">
+          <div><div style="font-weight:600;color:#1A2E35;font-size:15px">Nadia S.</div><div style="font-size:13px;color:#6B8A94">47 · Dubai, UAE</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="ss-sec" style="background:#fff">
+  <div class="ss-container" style="max-width:780px">
+    <div style="text-align:center;margin-bottom:48px">
+      <div class="ss-reveal" data-reveal style="text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:600;color:#126B82;margin-bottom:18px">Frequently Asked Questions</div>
+      <h2 class="ss-h2 ss-reveal" data-reveal data-delay="60" style="margin-bottom:20px">Everything You Need to Know Before You Start.</h2>
+      <p class="ss-reveal" data-reveal data-delay="120" style="font-size:17px">Still have questions? Book a free discovery call — we are happy to walk through anything not covered here.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div class="ss-faq ss-reveal open" data-reveal style="border:1px solid #D4E5EA;border-radius:14px;background:#fff;overflow:hidden">
+        <div class="ss-faq-head" style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 26px;cursor:pointer">
+          <span style="font-family:'Source Serif 4',serif;font-size:18px;font-weight:600;color:#1A2E35">Do I need a gym membership, or can I train from home?</span>
+          <svg class="ss-faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#126B82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="m6 9 6 6 6-6"/></svg>
+        </div>
+        <div class="ss-faq-body"><p style="padding:0 26px 24px;font-size:15.5px;color:#2D4A54;line-height:1.7">Both work equally well. Your program will be designed around whatever equipment you have access to — whether that is a commercial gym, a home setup with a few weights, or bodyweight only. We adapt to your reality, not the other way around.</p></div>
+      </div>
+      <div class="ss-faq ss-reveal" data-reveal data-delay="60" style="border:1px solid #D4E5EA;border-radius:14px;background:#fff;overflow:hidden">
+        <div class="ss-faq-head" style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 26px;cursor:pointer">
+          <span style="font-family:'Source Serif 4',serif;font-size:18px;font-weight:600;color:#1A2E35">How quickly will I see results?</span>
+          <svg class="ss-faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#126B82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="m6 9 6 6 6-6"/></svg>
+        </div>
+        <div class="ss-faq-body"><p style="padding:0 26px 24px;font-size:15.5px;color:#2D4A54;line-height:1.7">Most clients report feeling better within the first two to three weeks — improved energy, better sleep, and reduced stress. Physical changes typically become visible between weeks six and ten. Sustainable results do not follow a 30-day timeline, and we will not pretend they do.</p></div>
+      </div>
+      <div class="ss-faq ss-reveal" data-reveal data-delay="120" style="border:1px solid #D4E5EA;border-radius:14px;background:#fff;overflow:hidden">
+        <div class="ss-faq-head" style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 26px;cursor:pointer">
+          <span style="font-family:'Source Serif 4',serif;font-size:18px;font-weight:600;color:#1A2E35">Do you offer nutrition coaching?</span>
+          <svg class="ss-faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#126B82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="m6 9 6 6 6-6"/></svg>
+        </div>
+        <div class="ss-faq-body"><p style="padding:0 26px 24px;font-size:15.5px;color:#2D4A54;line-height:1.7">Yes. Nutrition guidance is included in the Transform and Elite packages. Our approach is practical and non-restrictive — we focus on building sustainable habits that support your training without turning food into a source of stress.</p></div>
+      </div>
+      <div class="ss-faq ss-reveal" data-reveal data-delay="180" style="border:1px solid #D4E5EA;border-radius:14px;background:#fff;overflow:hidden">
+        <div class="ss-faq-head" style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 26px;cursor:pointer">
+          <span style="font-family:'Source Serif 4',serif;font-size:18px;font-weight:600;color:#1A2E35">How do I get started?</span>
+          <svg class="ss-faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#126B82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="m6 9 6 6 6-6"/></svg>
+        </div>
+        <div class="ss-faq-body"><p style="padding:0 26px 24px;font-size:15.5px;color:#2D4A54;line-height:1.7">Book a complimentary 30-minute discovery call using the button below or the contact form. We will talk about your goals, answer your questions, and determine which program is the right fit. No sales pressure. No commitment required before you are ready.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BLOG ============ -->
+<section id="blog" class="ss-sec" style="background:#F5F8FA">
+  <div class="ss-container">
+    <div style="max-width:660px;margin-bottom:56px">
+      <div class="ss-reveal" data-reveal style="text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:600;color:#126B82;margin-bottom:18px">From the Journal</div>
+      <h2 class="ss-h2 ss-reveal" data-reveal data-delay="60" style="margin-bottom:20px">Coaching Insights. Honest Advice. Real Talk.</h2>
+    </div>
+    <div class="ss-g3">
+      <article class="ss-reveal ss-card" data-reveal style="background:#fff;border:1px solid #D4E5EA;border-radius:18px;overflow:hidden;cursor:pointer">
+        <img src="uploads/09_blog_barbell.jpg" alt="Barbell deadlift" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover">
+        <div style="padding:26px 24px">
+          <span style="font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#126B82">Training</span>
+          <h3 style="font-size:20px;line-height:1.3;margin:12px 0 12px">5 Strength Training Myths Every Woman Should Stop Believing</h3>
+          <p style="font-size:14.5px;color:#2D4A54;margin-bottom:18px">From "lifting makes you bulky" to "cardio is the key to weight loss" — here are the fitness beliefs that have been holding women back for decades, and what the evidence actually says.</p>
+          <div style="font-size:13px;color:#6B8A94">June 15, 2026 · 5 min read</div>
+        </div>
+      </article>
+      <article class="ss-reveal ss-card" data-reveal data-delay="100" style="background:#fff;border:1px solid #D4E5EA;border-radius:18px;overflow:hidden;cursor:pointer">
+        <img src="uploads/10_blog_journal.jpg" alt="Writing journal" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover">
+        <div style="padding:26px 24px">
+          <span style="font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#126B82">Mindset</span>
+          <h3 style="font-size:20px;line-height:1.3;margin:12px 0 12px">How to Build a Workout Habit When Life Refuses to Cooperate</h3>
+          <p style="font-size:14.5px;color:#2D4A54;margin-bottom:18px">The real reason consistency is hard is not willpower — it is structure. Here is how to build a training practice that survives a busy schedule, travel, and the chaos of real life.</p>
+          <div style="font-size:13px;color:#6B8A94">May 28, 2026 · 4 min read</div>
+        </div>
+      </article>
+      <article class="ss-reveal ss-card" data-reveal data-delay="200" style="background:#fff;border:1px solid #D4E5EA;border-radius:18px;overflow:hidden;cursor:pointer">
+        <img src="uploads/11_blog_rest.jpg" alt="Resting" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover">
+        <div style="padding:26px 24px">
+          <span style="font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#126B82">Recovery</span>
+          <h3 style="font-size:20px;line-height:1.3;margin:12px 0 12px">Rest Days Are Part of Your Training. Here Is Why That Matters.</h3>
+          <p style="font-size:14.5px;color:#2D4A54;margin-bottom:18px">Rest is not laziness — it is the mechanism through which strength is actually built. Understanding this physiological reality changes how you approach every week of training.</p>
+          <div style="font-size:13px;color:#6B8A94">May 12, 2026 · 3 min read</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT THE COACH ============ -->
+<section class="ss-sec" style="background:#fff">
+  <div class="ss-container">
+    <div class="ss-two-img" style="grid-template-columns:.7fr 1fr;align-items:flex-start">
+      <div class="ss-reveal ss-hideimg" data-reveal style="position:sticky;top:100px">
+        <img src="uploads/01_hero_coach.jpg" alt="Alexandra Moore, CPT" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:top center;border-radius:20px">
+      </div>
+      <div>
+        <div class="ss-reveal" data-reveal style="text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:600;color:#126B82;margin-bottom:16px">Your Coach</div>
+        <h2 class="ss-h2 ss-reveal" data-reveal data-delay="60" style="margin-bottom:8px">Alexandra Moore, CPT</h2>
+        <p class="ss-reveal" data-reveal data-delay="100" style="color:#126B82;font-weight:600;font-size:15px;margin-bottom:24px">Certified Personal Trainer · Strength &amp; Conditioning · Women's Wellness</p>
+        <p class="ss-reveal" data-reveal data-delay="140" style="font-size:16px;margin-bottom:18px">Alexandra has spent the last seven years coaching women through the full spectrum of fitness — beginners finding their footing, postpartum mothers rebuilding strength, endurance athletes adding power, and women in midlife who want to feel stronger than they did at 30.</p>
+        <p class="ss-reveal" data-reveal data-delay="160" style="font-size:16px;margin-bottom:32px">Her coaching is grounded in years of continuing education, lived experience as an athlete, and a firm belief that fitness is one of the most powerful self-care practices available to women — when approached with patience, structure, and genuine respect for the whole person.</p>
+
+        <div class="ss-reveal" data-reveal data-delay="200" style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:38px">
+          <div style="display:flex;gap:10px;align-items:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14px;color:#2D4A54">NASM Certified Personal Trainer (CPT)</span></div>
+          <div style="display:flex;gap:10px;align-items:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14px;color:#2D4A54">ACE Health Coach</span></div>
+          <div style="display:flex;gap:10px;align-items:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14px;color:#2D4A54">Functional Movement Screen (FMS) Certified</span></div>
+          <div style="display:flex;gap:10px;align-items:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14px;color:#2D4A54">Precision Nutrition Level 1 Coach</span></div>
+          <div style="display:flex;gap:10px;align-items:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14px;color:#2D4A54">TRX Suspension Training Certified</span></div>
+          <div style="display:flex;gap:10px;align-items:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BB1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg><span style="font-size:14px;color:#2D4A54">First Aid &amp; CPR Certified</span></div>
+        </div>
+
+        <div class="ss-reveal" data-reveal data-delay="240" style="border-left:2px solid #D4E5EA;padding-left:24px;display:flex;flex-direction:column;gap:18px">
+          <div style="position:relative"><div style="position:absolute;left:-30px;top:5px;width:10px;height:10px;border-radius:50%;background:#126B82"></div><span style="font-weight:700;color:#126B82;font-size:14px;margin-right:10px">2019</span><span style="font-size:14.5px;color:#2D4A54">Founded Serene Strength in New York</span></div>
+          <div style="position:relative"><div style="position:absolute;left:-30px;top:5px;width:10px;height:10px;border-radius:50%;background:#2BB1C4"></div><span style="font-weight:700;color:#126B82;font-size:14px;margin-right:10px">2021</span><span style="font-size:14.5px;color:#2D4A54">Expanded to international online coaching</span></div>
+          <div style="position:relative"><div style="position:absolute;left:-30px;top:5px;width:10px;height:10px;border-radius:50%;background:#2BB1C4"></div><span style="font-weight:700;color:#126B82;font-size:14px;margin-right:10px">2022</span><span style="font-size:14.5px;color:#2D4A54">Achieved Precision Nutrition certification</span></div>
+          <div style="position:relative"><div style="position:absolute;left:-30px;top:5px;width:10px;height:10px;border-radius:50%;background:#2BB1C4"></div><span style="font-weight:700;color:#126B82;font-size:14px;margin-right:10px">2023</span><span style="font-size:14.5px;color:#2D4A54">Launched small group programs and online community</span></div>
+          <div style="position:relative"><div style="position:absolute;left:-30px;top:5px;width:10px;height:10px;border-radius:50%;background:#2BB1C4"></div><span style="font-weight:700;color:#126B82;font-size:14px;margin-right:10px">2024</span><span style="font-size:14.5px;color:#2D4A54">200+ clients coached across 12 countries</span></div>
+          <div style="position:relative"><div style="position:absolute;left:-30px;top:5px;width:10px;height:10px;border-radius:50%;background:#2BB1C4"></div><span style="font-weight:700;color:#126B82;font-size:14px;margin-right:10px">2025</span><span style="font-size:14.5px;color:#2D4A54">Expanded to Dubai, UAE</span></div>
+          <div style="position:relative"><div style="position:absolute;left:-30px;top:5px;width:10px;height:10px;border-radius:50%;background:#F06543"></div><span style="font-weight:700;color:#F06543;font-size:14px;margin-right:10px">2026</span><span style="font-size:14.5px;color:#2D4A54">230+ active and past clients worldwide</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- pull quote strip -->
+<section style="background:#EEF4F7;padding:72px 0">
+  <div class="ss-container" style="max-width:900px;text-align:center">
+    <p class="ss-reveal" data-reveal style="font-family:'Source Serif 4',serif;font-style:italic;font-size:25px;line-height:1.5;color:#1A2E35;margin-bottom:20px">"The women I coach don't need to be fixed. They need to be supported. My job is to remove every obstacle between where they are and where they are already capable of going."</p>
+    <p class="ss-reveal" data-reveal data-delay="80" style="font-size:14px;font-weight:600;color:#126B82;letter-spacing:.5px">— Alexandra Moore, Founder of Serene Strength</p>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="ss-sec" style="background:#F5F8FA">
+  <div class="ss-container">
+    <div class="ss-two" style="align-items:flex-start;grid-template-columns:1.4fr 1fr">
+      <div>
+        <div class="ss-reveal" data-reveal style="text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:600;color:#126B82;margin-bottom:16px">Get in Touch</div>
+        <h2 class="ss-h2 ss-reveal" data-reveal data-delay="60" style="margin-bottom:18px">Ready to Start? Let's Talk.</h2>
+        <p class="ss-reveal" data-reveal data-delay="120" style="font-size:16.5px;margin-bottom:34px;max-width:540px">Book your complimentary 30-minute discovery call or send a message below. We respond to every inquiry within 24 hours — no assistants, no auto-replies.</p>
+        <form class="ss-form ss-reveal" data-reveal data-delay="160" style="background:#fff;border:1px solid #D4E5EA;border-radius:18px;padding:32px;display:flex;flex-direction:column;gap:18px">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+            <div><label style="display:block;font-size:13px;font-weight:600;color:#1A2E35;margin-bottom:7px">Full Name *</label><input type="text" required style="width:100%;padding:12px 14px;border:1px solid #D4E5EA;border-radius:8px;font-family:inherit;font-size:15px;color:#2D4A54;background:#F5F8FA"></div>
+            <div><label style="display:block;font-size:13px;font-weight:600;color:#1A2E35;margin-bottom:7px">Email Address *</label><input type="email" required style="width:100%;padding:12px 14px;border:1px solid #D4E5EA;border-radius:8px;font-family:inherit;font-size:15px;color:#2D4A54;background:#F5F8FA"></div>
+            <div><label style="display:block;font-size:13px;font-weight:600;color:#1A2E35;margin-bottom:7px">Phone Number</label><input type="tel" style="width:100%;padding:12px 14px;border:1px solid #D4E5EA;border-radius:8px;font-family:inherit;font-size:15px;color:#2D4A54;background:#F5F8FA"></div>
+            <div><label style="display:block;font-size:13px;font-weight:600;color:#1A2E35;margin-bottom:7px">Country / Location *</label><input type="text" required style="width:100%;padding:12px 14px;border:1px solid #D4E5EA;border-radius:8px;font-family:inherit;font-size:15px;color:#2D4A54;background:#F5F8FA"></div>
+          </div>
+          <div><label style="display:block;font-size:13px;font-weight:600;color:#1A2E35;margin-bottom:7px">How did you find us?</label><select style="width:100%;padding:12px 14px;border:1px solid #D4E5EA;border-radius:8px;font-family:inherit;font-size:15px;color:#2D4A54;background:#F5F8FA"><option>Google</option><option>Instagram</option><option>Referral</option><option>Blog</option><option>Other</option></select></div>
+          <div><label style="display:block;font-size:13px;font-weight:600;color:#1A2E35;margin-bottom:7px">What are your main goals?</label><textarea rows="4" style="width:100%;padding:12px 14px;border:1px solid #D4E5EA;border-radius:8px;font-family:inherit;font-size:15px;color:#2D4A54;background:#F5F8FA;resize:vertical"></textarea></div>
+          <div><label style="display:block;font-size:13px;font-weight:600;color:#1A2E35;margin-bottom:7px">Which package interests you?</label><select style="width:100%;padding:12px 14px;border:1px solid #D4E5EA;border-radius:8px;font-family:inherit;font-size:15px;color:#2D4A54;background:#F5F8FA"><option>Foundation</option><option>Transform</option><option>Elite</option><option>Not Sure Yet</option></select></div>
+          <button type="submit" class="ss-btn" style="background:#126B82;color:#fff;border:none;border-radius:8px;padding:15px;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit">Send My Message</button>
+          <p style="font-size:12.5px;color:#6B8A94;text-align:center;margin:0">Your information is never shared. See our <a href="#" style="color:#126B82">Privacy Policy</a>.</p>
+        </form>
+      </div>
+      <div class="ss-reveal" data-reveal data-delay="200" style="display:flex;flex-direction:column;gap:18px">
+        <div style="background:#fff;border:1px solid #D4E5EA;border-radius:14px;padding:22px;display:flex;gap:15px;align-items:flex-start">
+          <div style="width:42px;height:42px;border-radius:10px;background:#EEF4F7;display:flex;align-items:center;justify-content:center;color:#126B82;flex-shrink:0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div>
+          <div><div style="font-size:12.5px;color:#6B8A94;font-weight:600;text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Email</div><div style="font-size:15px;color:#1A2E35;font-weight:500">hello@serenestrength.com</div></div>
+        </div>
+        <div style="background:#fff;border:1px solid #D4E5EA;border-radius:14px;padding:22px;display:flex;gap:15px;align-items:flex-start">
+          <div style="width:42px;height:42px;border-radius:10px;background:#EEF4F7;display:flex;align-items:center;justify-content:center;color:#126B82;flex-shrink:0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></div>
+          <div><div style="font-size:12.5px;color:#6B8A94;font-weight:600;text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Phone</div><div style="font-size:15px;color:#1A2E35;font-weight:500">+1 (555) 000-0000</div></div>
+        </div>
+        <div style="background:#fff;border:1px solid #D4E5EA;border-radius:14px;padding:22px;display:flex;gap:15px;align-items:flex-start">
+          <div style="width:42px;height:42px;border-radius:10px;background:#EEF4F7;display:flex;align-items:center;justify-content:center;color:#126B82;flex-shrink:0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><div style="font-size:12.5px;color:#6B8A94;font-weight:600;text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Location</div><div style="font-size:15px;color:#1A2E35;font-weight:500">New York, NY · Available online worldwide</div></div>
+        </div>
+        <div style="background:#fff;border:1px solid #D4E5EA;border-radius:14px;padding:22px;display:flex;gap:15px;align-items:flex-start">
+          <div style="width:42px;height:42px;border-radius:10px;background:#EEF4F7;display:flex;align-items:center;justify-content:center;color:#126B82;flex-shrink:0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <div><div style="font-size:12.5px;color:#6B8A94;font-weight:600;text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Response</div><div style="font-size:15px;color:#1A2E35;font-weight:500">Within 24 hours</div></div>
+        </div>
+        <div style="background:#126B82;border-radius:14px;padding:24px;color:#fff">
+          <p style="font-size:15px;margin-bottom:14px;color:#fff">Prefer to schedule directly?</p>
+          <a href="#" class="ss-btn" style="display:inline-block;background:#F06543;color:#fff;text-decoration:none;border-radius:8px;padding:11px 22px;font-size:14px;font-weight:600">Book a Discovery Call</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MAP ============ -->
+<section class="ss-sec" style="background:#fff">
+  <div class="ss-container">
+    <div style="text-align:center;max-width:620px;margin:0 auto 40px">
+      <div class="ss-reveal" data-reveal style="text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:600;color:#126B82;margin-bottom:16px">Find Us</div>
+      <h2 class="ss-h2 ss-reveal" data-reveal data-delay="60" style="margin-bottom:16px">Visit the Studio in New York</h2>
+      <p class="ss-reveal" data-reveal data-delay="120" style="font-size:16px">Private sessions available by appointment. Online coaching available worldwide.</p>
+    </div>
+    <div class="ss-reveal" data-reveal style="border-radius:16px;overflow:hidden;border:1px solid #D4E5EA">
+      <iframe title="Serene Strength studio location" src="https://www.google.com/maps?q=New+York,+NY&output=embed" width="100%" height="420" style="border:0;display:block" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <div class="ss-reveal ss-g3" data-reveal style="margin-top:24px;gap:0;border:1px solid #D4E5EA;border-radius:14px;overflow:hidden;background:#F5F8FA">
+      <div style="padding:26px 28px;border-right:1px solid #D4E5EA"><div style="font-size:12.5px;color:#6B8A94;font-weight:600;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px">Studio Address</div><div style="font-size:15px;color:#1A2E35">123 Strength Ave, New York, NY</div></div>
+      <div style="padding:26px 28px;border-right:1px solid #D4E5EA"><div style="font-size:12.5px;color:#6B8A94;font-weight:600;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px">Hours</div><div style="font-size:15px;color:#1A2E35">Mon–Fri 6 AM–8 PM · Sat 8 AM–4 PM · Sun Closed</div></div>
+      <div style="padding:26px 28px"><div style="font-size:12.5px;color:#6B8A94;font-weight:600;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px">Online Coaching</div><div style="font-size:15px;color:#1A2E35">Available 7 days/week, all time zones</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer style="background:#1A2E35;color:#fff;padding:72px 0 0">
+  <div class="ss-container">
+    <div style="display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;padding-bottom:52px" class="ss-foot">
+      <div>
+        <div style="font-family:'Source Serif 4',serif;font-size:22px;font-weight:600;margin-bottom:16px">Serene Strength</div>
+        <p style="font-size:14.5px;color:#A8C8D4;line-height:1.65;margin-bottom:20px;max-width:300px">Private coaching for women who are ready to feel strong in their own skin.</p>
+        <div style="font-size:12.5px;color:#6B8A94;letter-spacing:.5px;font-weight:600">NASM · ACE · Precision Nutrition · FMS Certified</div>
+      </div>
+      <div>
+        <div style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:#2BB1C4;margin-bottom:18px">Quick Links</div>
+        <div style="display:flex;flex-direction:column;gap:11px">
+          <a href="#about" style="color:#A8C8D4;text-decoration:none;font-size:14.5px">About</a>
+          <a href="#services" style="color:#A8C8D4;text-decoration:none;font-size:14.5px">Services</a>
+          <a href="#packages" style="color:#A8C8D4;text-decoration:none;font-size:14.5px">Packages</a>
+          <a href="#testimonials" style="color:#A8C8D4;text-decoration:none;font-size:14.5px">Testimonials</a>
+          <a href="#blog" style="color:#A8C8D4;text-decoration:none;font-size:14.5px">Blog</a>
+          <a href="#contact" style="color:#A8C8D4;text-decoration:none;font-size:14.5px">Contact</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:#2BB1C4;margin-bottom:18px">Services</div>
+        <div style="display:flex;flex-direction:column;gap:11px">
+          <a href="#services" style="color:#A8C8D4;text-decoration:none;font-size:14.5px">Online Coaching</a>
+          <a href="#services" style="color:#A8C8D4;text-decoration:none;font-size:14.5px">Private Sessions</a>
+          <a href="#services" style="color:#A8C8D4;text-decoration:none;font-size:14.5px">Small Group Programs</a>
+          <a href="#contact" style="color:#A8C8D4;text-decoration:none;font-size:14.5px">Book Discovery Call</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:#2BB1C4;margin-bottom:18px">Connect</div>
+        <div style="display:flex;flex-direction:column;gap:11px">
+          <a href="#" style="color:#A8C8D4;text-decoration:none;font-size:14.5px">Instagram</a>
+          <a href="#" style="color:#A8C8D4;text-decoration:none;font-size:14.5px">YouTube</a>
+          <a href="#" style="color:#A8C8D4;text-decoration:none;font-size:14.5px">Facebook</a>
+          <a href="#" style="color:#A8C8D4;text-decoration:none;font-size:14.5px">TikTok</a>
+          <a href="#" style="color:#fff;text-decoration:none;font-size:14.5px;margin-top:4px;font-weight:500">hello@serenestrength.com</a>
+        </div>
+      </div>
+    </div>
+    <div style="border-top:1px solid rgba(255,255,255,.12);padding:24px 0;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center">
+      <div style="font-size:13.5px;color:#6B8A94">2026 Serene Strength. All rights reserved.</div>
+      <div style="display:flex;gap:22px"><a href="#" style="color:#A8C8D4;text-decoration:none;font-size:13.5px">Privacy Policy</a><a href="#" style="color:#A8C8D4;text-decoration:none;font-size:13.5px">Terms of Service</a><a href="#" style="color:#A8C8D4;text-decoration:none;font-size:13.5px">Refund Policy</a></div>
+    </div>
+  </div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount() {
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // ---- scroll reveal ----
+    const revs = document.querySelectorAll('[data-reveal]');
+    if (reduce) {
+      revs.forEach(e => e.classList.add('in'));
+    } else {
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach(en => {
+          if (en.isIntersecting) {
+            const el = en.target;
+            const d = el.getAttribute('data-delay') || 0;
+            el.style.transitionDelay = d + 'ms';
+            el.classList.add('in');
+            io.unobserve(el);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      revs.forEach(e => io.observe(e));
+    }
+
+    // ---- count up ----
+    const counts = document.querySelectorAll('[data-count]');
+    const cio = new IntersectionObserver((ents) => {
+      ents.forEach(en => {
+        if (en.isIntersecting) { this.countUp(en.target, reduce); cio.unobserve(en.target); }
+      });
+    }, { threshold: 0.5 });
+    counts.forEach(e => cio.observe(e));
+
+    // ---- nav scrolled state ----
+    const nav = document.querySelector('.ss-nav');
+    if (nav) {
+      const onScroll = () => {
+        if (window.scrollY > 80) {
+          nav.style.background = '#fff';
+          nav.style.boxShadow = '0 2px 24px rgba(26,46,53,.08)';
+          nav.style.padding = '14px 0';
+        } else {
+          nav.style.background = 'transparent';
+          nav.style.boxShadow = 'none';
+          nav.style.padding = '20px 0';
+        }
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+      this._onScroll = onScroll;
+    }
+
+    // ---- mobile menu ----
+    const menu = document.querySelector('.ss-mobile');
+    const burger = document.querySelector('.ss-burger');
+    const closeBtn = document.querySelector('.ss-mclose');
+    const openM = () => { if (menu) { menu.style.opacity = '1'; menu.style.pointerEvents = 'auto'; } };
+    const closeM = () => { if (menu) { menu.style.opacity = '0'; menu.style.pointerEvents = 'none'; } };
+    burger && burger.addEventListener('click', openM);
+    closeBtn && closeBtn.addEventListener('click', closeM);
+    menu && menu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeM));
+
+    // ---- FAQ accordion ----
+    document.querySelectorAll('.ss-faq').forEach(f => {
+      const head = f.querySelector('.ss-faq-head');
+      head && head.addEventListener('click', () => f.classList.toggle('open'));
+    });
+
+    // ---- contact form ----
+    const form = document.querySelector('.ss-form');
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const btn = form.querySelector('button[type=submit]');
+        if (btn) { btn.textContent = 'Message Sent \u2713'; btn.style.background = '#1F8A5B'; }
+      });
+    }
+  }
+
+  countUp(el, reduce) {
+    const target = parseFloat(el.getAttribute('data-count'));
+    const suf = el.getAttribute('data-suffix') || '';
+    const dec = parseInt(el.getAttribute('data-dec') || '0', 10);
+    if (reduce) { el.textContent = target.toFixed(dec) + suf; return; }
+    const dur = 1300;
+    const start = performance.now();
+    const step = (now) => {
+      const p = Math.min(1, (now - start) / dur);
+      const v = target * (1 - Math.pow(1 - p, 3));
+      el.textContent = Number(v).toFixed(dec) + suf;
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+
+  componentWillUnmount() {
+    if (this._onScroll) window.removeEventListener('scroll', this._onScroll);
+  }
+
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
